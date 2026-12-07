@@ -138,11 +138,11 @@
     "Website": "http://www.coronadotavern.com/",
     "Rating": 4.4,
     "Vibe": null,
-    "OffersHappyHour": "No",
+    "OffersHappyHour": "Yes",
     "HappyHour": {
-      "Days": "",
-      "Start": "",
-      "End": "",
+      "Days": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday",
+      "Start": "3:00:00 PM",
+      "End": "5:00:00 PM",
       "Start 2": "",
       "End 2": "",
       "Deals": "",
@@ -441,49 +441,6 @@
     "Email": ""
   },
   {
-    "ID": "12",
-    "Name": "Kimball Bar & Eatery",
-    "Address": "740 Bay Marina Dr, National City",
-    "Latitude": 32.6593727,
-    "Longitude": -117.1092623,
-    "Type": "restaurant, bar, point_of_interest, food, establishment",
-    "Website": "https://www.kimballsd.com/",
-    "Rating": 4.2,
-    "Vibe": null,
-    "OffersHappyHour": "Yes",
-    "HappyHour": {
-      "Days": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday",
-      "Start": "8:00:00 PM",
-      "End": "11:00:00 PM",
-      "Start 2": "",
-      "End 2": "",
-      "Deals": "Food, Drinks",
-      "Menu": "$2 off appetizers\n$2.50 off premium margs\n$2.50 off house cocktails\nDraft Beer: $5\nWine Glass: $5\nWells Cocktails: $5\nVarious daily deals"
-    },
-    "Promotions": {
-      "Description": "",
-      "Days": "",
-      "Start": "",
-      "End": "",
-      "Time Type": "",
-      "Other Info": ""
-    },
-    "Events": {
-      "Offers Events": "",
-      "Event Types": "",
-      "Mon": "",
-      "Tue": "",
-      "Wed": "",
-      "Thu": "",
-      "Fri": "",
-      "Sat": "",
-      "Sun": ""
-    },
-    "About": "",
-    "Show Promotions": "",
-    "Email": ""
-  },
-  {
     "ID": "13",
     "Name": "Stoney's Bar & Grill",
     "Address": "108 W 25th St Suite Q, National City",
@@ -545,49 +502,6 @@
       "End 2": "",
       "Deals": "Drinks",
       "Menu": "$5 off buckets\n$2 off pitchers\n$1 off drafts, bottled beer\n1/2 off paleta shots, margaritas, la toxica"
-    },
-    "Promotions": {
-      "Description": "",
-      "Days": "",
-      "Start": "",
-      "End": "",
-      "Time Type": "",
-      "Other Info": ""
-    },
-    "Events": {
-      "Offers Events": "",
-      "Event Types": "",
-      "Mon": "",
-      "Tue": "",
-      "Wed": "",
-      "Thu": "",
-      "Fri": "",
-      "Sat": "",
-      "Sun": ""
-    },
-    "About": "",
-    "Show Promotions": "",
-    "Email": ""
-  },
-  {
-    "ID": "15",
-    "Name": "Vogue Tavern",
-    "Address": "230 3rd Ave, Chula Vista",
-    "Latitude": 32.6436514,
-    "Longitude": -117.0810556,
-    "Type": "restaurant, bar, point_of_interest, food, establishment",
-    "Website": "http://voguetavern.com/",
-    "Rating": 4.5,
-    "Vibe": null,
-    "OffersHappyHour": "Yes",
-    "HappyHour": {
-      "Days": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday",
-      "Start": "3:00:00 PM",
-      "End": "5:00:00 PM",
-      "Start 2": "",
-      "End 2": "",
-      "Deals": "Food, Drinks",
-      "Menu": "Draft Beer, Micheladas, Margaritas, Wine Glass: $5\n2 sliders (beef or chicken), sandwich (kielbasa or bratwurst), pretzel bites, chili cheese fries: $5"
     },
     "Promotions": {
       "Description": "",
@@ -999,17 +913,6 @@
     "Type": "bar, point_of_interest, establishment",
     "Website": "http://docks-cocktail-lounge.edan.io/",
     "Rating": 3.8,
-    "Vibe": null
-  },
-  {
-    "ID": "31",
-    "Name": "Aja Lounge",
-    "Address": "2305 Highland Ave, National City",
-    "Latitude": 32.6651299,
-    "Longitude": -117.0932152,
-    "Type": "bar, point_of_interest, establishment",
-    "Website": "http://aja-lounge.edan.io/",
-    "Rating": 4,
     "Vibe": null
   },
   {
@@ -1879,17 +1782,6 @@
     "Vibe": null
   },
   {
-    "ID": "70",
-    "Name": "Westy's Bar & Grill",
-    "Address": "1029 Rosecrans St, San Diego",
-    "Latitude": 32.7207184,
-    "Longitude": -117.2322814,
-    "Type": "restaurant, bar, point_of_interest, food, establishment",
-    "Website": null,
-    "Rating": 3.6,
-    "Vibe": null
-  },
-  {
     "ID": "71",
     "Name": "Nicky Rottens Bar & Burger Joint",
     "Address": "100 Orange Ave, Coronado",
@@ -2415,7 +2307,39 @@
     "Type": "bar, restaurant, food, point_of_interest, establishment",
     "Website": "http://www.harborandskysandiego.com/",
     "Rating": 4.3,
-    "Vibe": null
+    "Vibe": null,
+    "OffersHappyHour": "Yes",
+    "HappyHour": {
+      "Days": "Monday, Tuesday, Wednesday, Thursday, Friday",
+      "Start": "4:00:00 PM",
+      "End": "6:00:00 PM",
+      "Start 2": "",
+      "End 2": "",
+      "Deals": "",
+      "Menu": ""
+    },
+    "Promotions": {
+      "Description": "",
+      "Days": "",
+      "Start": "",
+      "End": "",
+      "Time Type": "",
+      "Other Info": ""
+    },
+    "Events": {
+      "Offers Events": "",
+      "Event Types": "",
+      "Mon": "",
+      "Tue": "",
+      "Wed": "",
+      "Thu": "",
+      "Fri": "",
+      "Sat": "",
+      "Sun": ""
+    },
+    "About": "",
+    "Show Promotions": "",
+    "Email": ""
   },
   {
     "ID": "87",
@@ -2640,9 +2564,41 @@
     "Latitude": 32.7105823,
     "Longitude": -117.1589682,
     "Type": "bar, restaurant, food, point_of_interest, establishment",
-    "Website": null,
+    "Website": "https://tivolibarsd.com/",
     "Rating": 4.4,
-    "Vibe": null
+    "Vibe": null,
+    "OffersHappyHour": "Yes",
+    "HappyHour": {
+      "Days": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday",
+      "Start": "12:00:00 PM",
+      "End": "7:00:00 PM",
+      "Start 2": "10:00:00 PM",
+      "End 2": "12:00:00 AM",
+      "Deals": "",
+      "Menu": ""
+    },
+    "Promotions": {
+      "Description": "",
+      "Days": "",
+      "Start": "",
+      "End": "",
+      "Time Type": "",
+      "Other Info": ""
+    },
+    "Events": {
+      "Offers Events": "",
+      "Event Types": "",
+      "Mon": "",
+      "Tue": "",
+      "Wed": "",
+      "Thu": "",
+      "Fri": "",
+      "Sat": "",
+      "Sun": ""
+    },
+    "About": "",
+    "Show Promotions": "",
+    "Email": ""
   },
   {
     "ID": "96",
@@ -3010,7 +2966,39 @@
     "Type": "bar, food, point_of_interest, establishment",
     "Website": "http://www.mwinehouse.com/",
     "Rating": 4.6,
-    "Vibe": null
+    "Vibe": null,
+    "OffersHappyHour": "Yes",
+    "HappyHour": {
+      "Days": "Monday, Tuesday, Wednesday, Thursday",
+      "Start": "3:00:00 PM",
+      "End": "6:00:00 PM",
+      "Start 2": "",
+      "End 2": "",
+      "Deals": "",
+      "Menu": ""
+    },
+    "Promotions": {
+      "Description": "",
+      "Days": "",
+      "Start": "",
+      "End": "",
+      "Time Type": "",
+      "Other Info": ""
+    },
+    "Events": {
+      "Offers Events": "",
+      "Event Types": "",
+      "Mon": "",
+      "Tue": "",
+      "Wed": "",
+      "Thu": "",
+      "Fri": "",
+      "Sat": "",
+      "Sun": ""
+    },
+    "About": "",
+    "Show Promotions": "",
+    "Email": ""
   },
   {
     "ID": "112",
@@ -4655,7 +4643,39 @@
     "Type": "bar, restaurant, food, point_of_interest, establishment",
     "Website": "https://www.islandpalms.com/dining",
     "Rating": 4.3,
-    "Vibe": null
+    "Vibe": null,
+    "OffersHappyHour": "Yes",
+    "HappyHour": {
+      "Days": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday",
+      "Start": "4:00:00 PM",
+      "End": "6:00:00 PM",
+      "Start 2": "",
+      "End 2": "",
+      "Deals": "Food",
+      "Menu": "$2 off Island Tapas"
+    },
+    "Promotions": {
+      "Description": "",
+      "Days": "",
+      "Start": "",
+      "End": "",
+      "Time Type": "",
+      "Other Info": ""
+    },
+    "Events": {
+      "Offers Events": "",
+      "Event Types": "",
+      "Mon": "",
+      "Tue": "",
+      "Wed": "",
+      "Thu": "",
+      "Fri": "",
+      "Sat": "",
+      "Sun": ""
+    },
+    "About": "",
+    "Show Promotions": "",
+    "Email": ""
   },
   {
     "ID": "183",
@@ -4990,7 +5010,39 @@
     "Type": "bar, restaurant, food, point_of_interest, establishment",
     "Website": "http://www.offshoretavern.com/",
     "Rating": 4.5,
-    "Vibe": null
+    "Vibe": null,
+    "OffersHappyHour": "Yes",
+    "HappyHour": {
+      "Days": "Monday, Tuesday, Wednesday, Thursday, Friday",
+      "Start": "3:00:00 PM",
+      "End": "6:00:00 PM",
+      "Start 2": "",
+      "End 2": "",
+      "Deals": "",
+      "Menu": ""
+    },
+    "Promotions": {
+      "Description": "",
+      "Days": "",
+      "Start": "",
+      "End": "",
+      "Time Type": "",
+      "Other Info": ""
+    },
+    "Events": {
+      "Offers Events": "",
+      "Event Types": "",
+      "Mon": "",
+      "Tue": "",
+      "Wed": "",
+      "Thu": "",
+      "Fri": "",
+      "Sat": "",
+      "Sun": ""
+    },
+    "About": "",
+    "Show Promotions": "",
+    "Email": ""
   },
   {
     "ID": "196",
@@ -5216,7 +5268,39 @@
     "Type": "night_club, bar, point_of_interest, establishment",
     "Website": null,
     "Rating": 4.4,
-    "Vibe": null
+    "Vibe": null,
+    "OffersHappyHour": "Yes",
+    "HappyHour": {
+      "Days": "Wednesday, Thursday, Friday",
+      "Start": "4:00:00 PM",
+      "End": "6:00:00 PM",
+      "Start 2": "",
+      "End 2": "",
+      "Deals": "",
+      "Menu": ""
+    },
+    "Promotions": {
+      "Description": "",
+      "Days": "",
+      "Start": "",
+      "End": "",
+      "Time Type": "",
+      "Other Info": ""
+    },
+    "Events": {
+      "Offers Events": "",
+      "Event Types": "",
+      "Mon": "",
+      "Tue": "",
+      "Wed": "",
+      "Thu": "",
+      "Fri": "",
+      "Sat": "",
+      "Sun": ""
+    },
+    "About": "",
+    "Show Promotions": "",
+    "Email": ""
   },
   {
     "ID": "202",
@@ -6560,17 +6644,6 @@
     "Vibe": null
   },
   {
-    "ID": "257",
-    "Name": "Windsock Bar & Grill",
-    "Address": "2904 Pacific Hwy, San Diego",
-    "Latitude": 32.7326736,
-    "Longitude": -117.175996,
-    "Type": "bar, point_of_interest, establishment",
-    "Website": null,
-    "Rating": null,
-    "Vibe": null
-  },
-  {
     "ID": "258",
     "Name": "Swan Bar",
     "Address": "2933 Adams Ave, San Diego",
@@ -7215,7 +7288,39 @@
     "Type": "bar, point_of_interest, establishment",
     "Website": "http://truenorthtavern.com/",
     "Rating": 4.1,
-    "Vibe": null
+    "Vibe": null,
+    "OffersHappyHour": "Yes",
+    "HappyHour": {
+      "Days": "Sunday",
+      "Start": "11:00:00 AM",
+      "End": "10:00:00 PM",
+      "Start 2": "",
+      "End 2": "",
+      "Deals": "",
+      "Menu": "Sunday 11 am - 10 pm"
+    },
+    "Promotions": {
+      "Description": "",
+      "Days": "",
+      "Start": "",
+      "End": "",
+      "Time Type": "",
+      "Other Info": ""
+    },
+    "Events": {
+      "Offers Events": "",
+      "Event Types": "",
+      "Mon": "",
+      "Tue": "",
+      "Wed": "",
+      "Thu": "",
+      "Fri": "",
+      "Sat": "",
+      "Sun": ""
+    },
+    "About": "",
+    "Show Promotions": "",
+    "Email": ""
   },
   {
     "ID": "279",
@@ -7226,7 +7331,39 @@
     "Type": "bar, point_of_interest, establishment",
     "Website": "http://www.pecsbar.com/",
     "Rating": 4.1,
-    "Vibe": null
+    "Vibe": null,
+    "OffersHappyHour": "Yes",
+    "HappyHour": {
+      "Days": "Monday, Tuesday, Wednesday, Thursday, Friday",
+      "Start": "12:00:00 PM",
+      "End": "7:00:00 PM",
+      "Start 2": "",
+      "End 2": "",
+      "Deals": "",
+      "Menu": ""
+    },
+    "Promotions": {
+      "Description": "",
+      "Days": "",
+      "Start": "",
+      "End": "",
+      "Time Type": "",
+      "Other Info": ""
+    },
+    "Events": {
+      "Offers Events": "",
+      "Event Types": "",
+      "Mon": "",
+      "Tue": "",
+      "Wed": "",
+      "Thu": "",
+      "Fri": "",
+      "Sat": "",
+      "Sun": ""
+    },
+    "About": "",
+    "Show Promotions": "",
+    "Email": ""
   },
   {
     "ID": "280",
@@ -7237,7 +7374,39 @@
     "Type": "bar, point_of_interest, establishment",
     "Website": "http://www.numberonefifth.com/",
     "Rating": 4.4,
-    "Vibe": null
+    "Vibe": null,
+    "OffersHappyHour": "Yes",
+    "HappyHour": {
+      "Days": "Monday, Tuesday, Wednesday, Thursday, Friday",
+      "Start": "2:00:00 PM",
+      "End": "6:00:00 PM",
+      "Start 2": "",
+      "End 2": "",
+      "Deals": "",
+      "Menu": ""
+    },
+    "Promotions": {
+      "Description": "",
+      "Days": "",
+      "Start": "",
+      "End": "",
+      "Time Type": "",
+      "Other Info": ""
+    },
+    "Events": {
+      "Offers Events": "",
+      "Event Types": "",
+      "Mon": "",
+      "Tue": "",
+      "Wed": "",
+      "Thu": "",
+      "Fri": "",
+      "Sat": "",
+      "Sun": ""
+    },
+    "About": "",
+    "Show Promotions": "",
+    "Email": ""
   },
   {
     "ID": "281",
@@ -7518,7 +7687,39 @@
     "Type": "bar, restaurant, food, point_of_interest, establishment",
     "Website": "http://www.taproombeerco.com/",
     "Rating": 4.6,
-    "Vibe": null
+    "Vibe": null,
+    "OffersHappyHour": "Yes",
+    "HappyHour": {
+      "Days": "Monday, Tuesday, Wednesday, Thursday, Friday",
+      "Start": "3:00:00 PM",
+      "End": "6:00:00 PM",
+      "Start 2": "",
+      "End 2": "",
+      "Deals": "Food, Drinks",
+      "Menu": "$2 off drafts, wines, and draft cocktails\n$2 off select apps"
+    },
+    "Promotions": {
+      "Description": "",
+      "Days": "",
+      "Start": "",
+      "End": "",
+      "Time Type": "",
+      "Other Info": ""
+    },
+    "Events": {
+      "Offers Events": "",
+      "Event Types": "",
+      "Mon": "",
+      "Tue": "",
+      "Wed": "",
+      "Thu": "",
+      "Fri": "",
+      "Sat": "",
+      "Sun": ""
+    },
+    "About": "",
+    "Show Promotions": "",
+    "Email": ""
   },
   {
     "ID": "292",
@@ -7669,7 +7870,39 @@
     "Type": "liquor_store, bar, restaurant, food, store, point_of_interest, establishment",
     "Website": "http://www.negociantwinery.com/",
     "Rating": 4.5,
-    "Vibe": null
+    "Vibe": null,
+    "OffersHappyHour": "Yes",
+    "HappyHour": {
+      "Days": "Wednesday, Thursday, Friday, Saturday, Sunday",
+      "Start": "4:00:00 PM",
+      "End": "6:00:00 PM",
+      "Start 2": "12:00:00 PM",
+      "End 2": "4:00:00 PM",
+      "Deals": "",
+      "Menu": "12:00 PM - 4:00 PM: SUNDAY ONLY\n4:00 PM - 6:00 PM: all other days (Wednesday - Saturday)"
+    },
+    "Promotions": {
+      "Description": "",
+      "Days": "",
+      "Start": "",
+      "End": "",
+      "Time Type": "",
+      "Other Info": ""
+    },
+    "Events": {
+      "Offers Events": "",
+      "Event Types": "",
+      "Mon": "",
+      "Tue": "",
+      "Wed": "",
+      "Thu": "",
+      "Fri": "",
+      "Sat": "",
+      "Sun": ""
+    },
+    "About": "",
+    "Show Promotions": "",
+    "Email": ""
   },
   {
     "ID": "297",
@@ -7680,7 +7913,39 @@
     "Type": "restaurant, bar, food, point_of_interest, establishment",
     "Website": "http://www.whiskersandwinebar.com/",
     "Rating": 4.9,
-    "Vibe": null
+    "Vibe": null,
+    "OffersHappyHour": "Yes",
+    "HappyHour": {
+      "Days": "Tuesday, Wednesday, Thursday, Friday",
+      "Start": "4:00:00 PM",
+      "End": "5:15:00 PM",
+      "Start 2": "",
+      "End 2": "",
+      "Deals": "Food, Drinks",
+      "Menu": "$2 off all food and drinks"
+    },
+    "Promotions": {
+      "Description": "",
+      "Days": "",
+      "Start": "",
+      "End": "",
+      "Time Type": "",
+      "Other Info": ""
+    },
+    "Events": {
+      "Offers Events": "",
+      "Event Types": "",
+      "Mon": "",
+      "Tue": "",
+      "Wed": "",
+      "Thu": "",
+      "Fri": "",
+      "Sat": "",
+      "Sun": ""
+    },
+    "About": "",
+    "Show Promotions": "",
+    "Email": ""
   },
   {
     "ID": "298",
@@ -7928,7 +8193,39 @@
     "Type": "bar, point_of_interest, establishment",
     "Website": "http://thetowerbar.com/",
     "Rating": 4.6,
-    "Vibe": null
+    "Vibe": null,
+    "OffersHappyHour": "Yes",
+    "HappyHour": {
+      "Days": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday",
+      "Start": "4:00:00 PM",
+      "End": "7:00:00 PM",
+      "Start 2": "",
+      "End 2": "",
+      "Deals": "Drinks",
+      "Menu": "$1 off all drafts and wells"
+    },
+    "Promotions": {
+      "Description": "",
+      "Days": "",
+      "Start": "",
+      "End": "",
+      "Time Type": "",
+      "Other Info": ""
+    },
+    "Events": {
+      "Offers Events": "",
+      "Event Types": "",
+      "Mon": "",
+      "Tue": "",
+      "Wed": "",
+      "Thu": "",
+      "Fri": "",
+      "Sat": "",
+      "Sun": ""
+    },
+    "About": "",
+    "Show Promotions": "",
+    "Email": ""
   },
   {
     "ID": "306",
@@ -7993,7 +8290,39 @@
     "Type": "bar, point_of_interest, establishment",
     "Website": null,
     "Rating": 4.5,
-    "Vibe": null
+    "Vibe": null,
+    "OffersHappyHour": "Yes",
+    "HappyHour": {
+      "Days": "Monday, Tuesday, Wednesday, Thursday, Friday",
+      "Start": "3:00:00 PM",
+      "End": "7:00:00 PM",
+      "Start 2": "",
+      "End 2": "",
+      "Deals": "",
+      "Menu": ""
+    },
+    "Promotions": {
+      "Description": "",
+      "Days": "",
+      "Start": "",
+      "End": "",
+      "Time Type": "",
+      "Other Info": ""
+    },
+    "Events": {
+      "Offers Events": "",
+      "Event Types": "",
+      "Mon": "",
+      "Tue": "",
+      "Wed": "",
+      "Thu": "",
+      "Fri": "",
+      "Sat": "",
+      "Sun": ""
+    },
+    "About": "",
+    "Show Promotions": "",
+    "Email": ""
   },
   {
     "ID": "309",
@@ -8187,7 +8516,39 @@
     "Type": "bar, point_of_interest, establishment",
     "Website": "http://www.sycamoreden.com/",
     "Rating": 4.4,
-    "Vibe": null
+    "Vibe": null,
+    "OffersHappyHour": "Yes",
+    "HappyHour": {
+      "Days": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday",
+      "Start": "5:00:00 PM",
+      "End": "7:00:00 PM",
+      "Start 2": "",
+      "End 2": "",
+      "Deals": "Drinks",
+      "Menu": "50% off select drinks\nFri - Sun starts at 2 pm"
+    },
+    "Promotions": {
+      "Description": "",
+      "Days": "",
+      "Start": "",
+      "End": "",
+      "Time Type": "",
+      "Other Info": ""
+    },
+    "Events": {
+      "Offers Events": "",
+      "Event Types": "",
+      "Mon": "",
+      "Tue": "",
+      "Wed": "",
+      "Thu": "",
+      "Fri": "",
+      "Sat": "",
+      "Sun": ""
+    },
+    "About": "",
+    "Show Promotions": "",
+    "Email": ""
   },
   {
     "ID": "315",
@@ -9900,13 +10261,15 @@
     "Website": "https://silverfoxloungepb.com/",
     "Rating": 4.5,
     "Vibe": null,
-    "OffersHappyHour": "",
+    "OffersHappyHour": "Yes",
     "HappyHour": {
-      "Days": "",
-      "Start": "",
-      "End": "",
-      "Deals": "",
-      "Menu": ""
+      "Days": "Saturday, Sunday",
+      "Start": "6:00:00 AM",
+      "End": "3:00:00 PM",
+      "Start 2": "",
+      "End 2": "",
+      "Deals": "Drinks",
+      "Menu": "Well Margaritas, Bloody Marys, and Screwdrivers: $7"
     },
     "Promotions": {
       "Description": "",
@@ -10278,47 +10641,6 @@
     "Type": "liquor_store, bar, food, point_of_interest, store, establishment",
     "Website": "https://www.ljcraftedwines.com/",
     "Rating": 4.7,
-    "Vibe": null,
-    "OffersHappyHour": "",
-    "HappyHour": {
-      "Days": "",
-      "Start": "",
-      "End": "",
-      "Deals": "",
-      "Menu": ""
-    },
-    "Promotions": {
-      "Description": "",
-      "Days": "",
-      "Start": "",
-      "End": "",
-      "Time Type": "",
-      "Other Info": ""
-    },
-    "Events": {
-      "Offers Events": "",
-      "Event Types": "",
-      "Mon": "",
-      "Tue": "",
-      "Wed": "",
-      "Thu": "",
-      "Fri": "",
-      "Sat": "",
-      "Sun": ""
-    },
-    "About": "",
-    "Show Promotions": "",
-    "Email": ""
-  },
-  {
-    "ID": "374",
-    "Name": "Froggy's by the French Gourmet",
-    "Address": "954 Turquoise St, San Diego",
-    "Latitude": 32.8093341,
-    "Longitude": -117.2565122,
-    "Type": "bar, restaurant, food, point_of_interest, establishment",
-    "Website": "http://froggyspb.com/",
-    "Rating": 4.4,
     "Vibe": null,
     "OffersHappyHour": "",
     "HappyHour": {
