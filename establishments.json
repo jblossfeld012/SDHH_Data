@@ -2483,13 +2483,13 @@
     "Vibe": null,
     "OffersHappyHour": "Yes",
     "HappyHour": {
-      "Days": "Monday, Tuesday, Wednesday, Thursday",
+      "Days": "Monday, Tuesday, Wednesday, Thursday, Friday",
       "Start": "4:00:00 PM",
       "End": "12:00:00 AM",
-      "Start 2": "9:00:00 PM",
-      "End 2": "11:00:00 PM",
+      "Start 2": "",
+      "End 2": "",
       "Deals": "Drinks",
-      "Menu": "Draft Beer: $4\nWine Glass: $4\nWell Drinks: $4\n*Note: happy hour also offered 9 pm until close\nFriday all day happy hour"
+      "Menu": "Draft Beer: $4\nWine Glass: $4\nWell Drinks: $4\nFriday all day happy hour"
     },
     "Promotions": {
       "Description": "",
@@ -4875,10 +4875,10 @@
       "Days": "Monday, Tuesday, Wednesday, Thursday, Friday",
       "Start": "4:30:00 PM",
       "End": "6:30:00 PM",
-      "Start 2": "8:00:00 PM",
-      "End 2": "10:00:00 PM",
+      "Start 2": "",
+      "End 2": "",
       "Deals": "Food, Drinks",
-      "Menu": "Featured Cocktails: $8-10\nDraft Beer: $8\nWine Glass: $8\nSmall Plates: $8-10\n*Note: Happy hour on Friday-Sunday is 8-10 pm"
+      "Menu": "Featured Cocktails: $8-10\nDraft Beer: $8\nWine Glass: $8\nSmall Plates: $8-10"
     },
     "Promotions": {
       "Description": "",
@@ -8465,7 +8465,7 @@
     "Vibe": null,
     "OffersHappyHour": "Yes",
     "HappyHour": {
-      "Days": "Monday, Tuesday, Wednesday, Thursday, Friday",
+      "Days": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday",
       "Start": "3:00:00 PM",
       "End": "6:30:00 PM",
       "Start 2": "",
