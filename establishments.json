@@ -313,7 +313,7 @@
     "OffersHappyHour": "Yes",
     "HappyHour": {
       "Days": "Monday, Tuesday, Wednesday, Thursday, Sunday",
-      "Start": "3:00:00 PM",
+      "Start": "4:00:00 PM",
       "End": "6:00:00 PM",
       "Start 2": "",
       "End 2": "",
@@ -549,9 +549,9 @@
     "Vibe": null,
     "OffersHappyHour": "Yes",
     "HappyHour": {
-      "Days": "Monday, Tuesday, Wednesday",
-      "Start": "3:00:00 PM",
-      "End": "6:00:00 PM",
+      "Days": "Monday, Tuesday, Wednesday, Thursday",
+      "Start": "11:00:00 AM",
+      "End": "4:00:00 PM",
       "Start 2": "",
       "End 2": "",
       "Deals": "Food, Drinks",
@@ -1339,7 +1339,7 @@
     "Vibe": null,
     "OffersHappyHour": "Yes",
     "HappyHour": {
-      "Days": "Monday, Tuesday, Wednesday, Thursday, Friday",
+      "Days": "Monday, Tuesday, Wednesday, Thursday, Friday, Sunday",
       "Start": "3:00:00 PM",
       "End": "6:00:00 PM",
       "Start 2": "",
@@ -1804,13 +1804,13 @@
     "Vibe": null,
     "OffersHappyHour": "Yes",
     "HappyHour": {
-      "Days": "Monday, Tuesday, Wednesday, Thursday, Friday",
+      "Days": "Tuesday, Wednesday, Thursday, Friday",
       "Start": "4:00:00 PM",
       "End": "6:00:00 PM",
       "Start 2": "",
       "End 2": "",
       "Deals": "Food, Drinks",
-      "Menu": "Various food and drink deals"
+      "Menu": "Beer, Wine, & Wells: $6\nBalboa, Fry, & Beer (or Soda) Combo: $20"
     },
     "Promotions": {
       "Description": "",
@@ -2484,12 +2484,12 @@
     "OffersHappyHour": "Yes",
     "HappyHour": {
       "Days": "Monday, Tuesday, Wednesday, Thursday",
-      "Start": "11:00:00 AM",
-      "End": "7:00:00 PM",
+      "Start": "4:00:00 PM",
+      "End": "12:00:00 AM",
       "Start 2": "9:00:00 PM",
       "End 2": "11:00:00 PM",
       "Deals": "Drinks",
-      "Menu": "Draft Beer: $4\nWine Glass: $4\nWell Drinks: $4\n*Note: happy hour also offered 9 pm until close"
+      "Menu": "Draft Beer: $4\nWine Glass: $4\nWell Drinks: $4\n*Note: happy hour also offered 9 pm until close\nFriday all day happy hour"
     },
     "Promotions": {
       "Description": "",
@@ -2851,10 +2851,10 @@
     "OffersHappyHour": "Yes",
     "HappyHour": {
       "Days": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday",
-      "Start": "3:00:00 PM\n9:00:00 PM",
-      "End": "6:00:00 PM\n11:00:00 PM",
-      "Start 2": "",
-      "End 2": "",
+      "Start": "3:00:00 PM",
+      "End": "6:00:00 PM",
+      "Start 2": "9:00:00 PM",
+      "End 2": "11:00:00 PM",
       "Deals": "Food, Drinks",
       "Menu": "Speciality cocktails: $12\n$2 off draft beer\n$2 off wine glasses\n$2 off appetizers"
     },
@@ -3387,7 +3387,39 @@
     "Type": "bar, restaurant, point_of_interest, food, establishment",
     "Website": "http://www.theshouthouse.com/",
     "Rating": 4.7,
-    "Vibe": null
+    "Vibe": null,
+    "OffersHappyHour": "Yes",
+    "HappyHour": {
+      "Days": "Friday",
+      "Start": "10:00:00 PM",
+      "End": "11:00:00 PM",
+      "Start 2": "",
+      "End 2": "",
+      "Deals": "Drinks",
+      "Menu": "1/2 OFF Domestic Bottles & Seltzers"
+    },
+    "Promotions": {
+      "Description": "",
+      "Days": "",
+      "Start": "",
+      "End": "",
+      "Time Type": "",
+      "Other Info": ""
+    },
+    "Events": {
+      "Offers Events": "",
+      "Event Types": "",
+      "Mon": "",
+      "Tue": "",
+      "Wed": "",
+      "Thu": "",
+      "Fri": "",
+      "Sat": "",
+      "Sun": ""
+    },
+    "About": "",
+    "Show Promotions": "",
+    "Email": ""
   },
   {
     "ID": "127",
@@ -3552,9 +3584,9 @@
     "Vibe": null,
     "OffersHappyHour": "Yes",
     "HappyHour": {
-      "Days": "Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday",
+      "Days": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday",
       "Start": "4:00:00 PM",
-      "End": "7:00:00 PM",
+      "End": "8:00:00 PM",
       "Start 2": "",
       "End 2": "",
       "Deals": "Drinks",
@@ -4840,9 +4872,9 @@
     "Vibe": null,
     "OffersHappyHour": "Yes",
     "HappyHour": {
-      "Days": "Monday, Tuesday, Wednesday, Thursday, Sunday",
-      "Start": "5:00:00 PM",
-      "End": "7:00:00 PM",
+      "Days": "Monday, Tuesday, Wednesday, Thursday, Friday",
+      "Start": "4:30:00 PM",
+      "End": "6:30:00 PM",
       "Start 2": "8:00:00 PM",
       "End 2": "10:00:00 PM",
       "Deals": "Food, Drinks",
@@ -4905,8 +4937,8 @@
     "Vibe": null,
     "OffersHappyHour": "Yes",
     "HappyHour": {
-      "Days": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday",
-      "Start": "3:00:00 PM",
+      "Days": "Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday",
+      "Start": "4:00:00 PM",
       "End": "6:00:00 PM",
       "Start 2": "",
       "End 2": "",
@@ -5458,10 +5490,10 @@
       "Days": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday",
       "Start": "3:00:00 PM",
       "End": "7:00:00 PM",
-      "Start 2": "3:00:00 PM",
-      "End 2": "2:00:00 AM",
+      "Start 2": "",
+      "End 2": "",
       "Deals": "Food, Drinks",
-      "Menu": "$1 off everything\n*Note: happy hour applies all day on Mondays and 12-3 pm Sat/Sun"
+      "Menu": "$1 off everything\n*Note: happy hour applies all day on Mondays and 12-3 pm Sat/Sun\nFriday happy hour is 12 - 7 pm, Sat / Sun happy hour is 12 - 3 pm"
     },
     "Promotions": {
       "Description": "",
@@ -6016,9 +6048,9 @@
     "Vibe": null,
     "OffersHappyHour": "Yes",
     "HappyHour": {
-      "Days": "Tuesday, Wednesday, Thursday, Friday, Saturday",
+      "Days": "Tuesday, Wednesday, Thursday, Friday",
       "Start": "5:00:00 PM",
-      "End": "8:00:00 PM",
+      "End": "7:00:00 PM",
       "Start 2": "",
       "End 2": "",
       "Deals": "Drinks",
@@ -6178,9 +6210,9 @@
     "Vibe": null,
     "OffersHappyHour": "Yes",
     "HappyHour": {
-      "Days": "Wednesday, Thursday, Friday",
+      "Days": "Wednesday, Thursday, Friday, Saturday",
       "Start": "3:30:00 PM",
-      "End": "5:00:00 PM",
+      "End": "6:00:00 PM",
       "Start 2": "",
       "End 2": "",
       "Deals": "Food, Drinks",
@@ -6384,10 +6416,10 @@
     "OffersHappyHour": "Yes",
     "HappyHour": {
       "Days": "Monday, Tuesday, Wednesday, Thursday, Friday",
-      "Start": "11:00:00 AM",
+      "Start": "2:00:00 PM",
       "End": "4:20:00 PM",
-      "Start 2": "11:00:00 AM",
-      "End 2": "8:00:00 PM",
+      "Start 2": "",
+      "End 2": "",
       "Deals": "Food, Drinks",
       "Menu": "Draft Beer: $5\nWine Glass: $6\nWell Cocktails: $6\nDomestic Pitchers: $14\n$5 off beach buckets of mimosas\nVarious appetizers: $4-7\n*Note: happy hour all day Monday"
     },
@@ -6513,7 +6545,7 @@
     "Vibe": null,
     "OffersHappyHour": "Yes",
     "HappyHour": {
-      "Days": "Monday, Tuesday, Wednesday, Thursday, Friday",
+      "Days": "Monday, Tuesday, Wednesday, Thursday",
       "Start": "12:00:00 PM",
       "End": "4:00:00 PM",
       "Start 2": "",
@@ -7648,8 +7680,8 @@
     "OffersHappyHour": "Yes",
     "HappyHour": {
       "Days": "Monday, Tuesday, Wednesday, Thursday, Sunday",
-      "Start": "3:00:00 PM",
-      "End": "5:00:00 PM",
+      "Start": "4:00:00 PM",
+      "End": "6:00:00 PM",
       "Start 2": "",
       "End 2": "",
       "Deals": "Food, Drinks",
@@ -8154,7 +8186,7 @@
     "OffersHappyHour": "Yes",
     "HappyHour": {
       "Days": "Monday, Tuesday, Wednesday, Thursday, Friday",
-      "Start": "3:00:00 PM",
+      "Start": "2:00:00 PM",
       "End": "6:00:00 PM",
       "Start 2": "",
       "End 2": "",
@@ -8439,7 +8471,7 @@
       "Start 2": "",
       "End 2": "",
       "Deals": "Drinks",
-      "Menu": "Tropical Drinks starting at $6.25\n\nWell drinks starting at $4.95\n\nMargaritas starting at $6.25\n\nDraft beer starting at $3.25"
+      "Menu": "Tropical Drinks starting at $6.25\n\nWell drinks starting at $4.95\n\nMargaritas starting at $6.25\n\nDraft beer starting at $3.25\nSunday Happy hour is all day, Monday happy hour is 3 pm - close"
     },
     "Promotions": {
       "Description": "",
@@ -8665,7 +8697,7 @@
       "Start 2": "",
       "End 2": "",
       "Deals": "Drinks",
-      "Menu": "Draft Beer: $5\nSelect Bottled Beer: $5\nWell Cocktails: $5\nSelect Shots: $5"
+      "Menu": "Draft Beer: $5.50\nSelect Bottled Beer: $5\nWell Cocktails: $5\nSelect Shots: $5\nSAT/SUN Happy Hour is 10 am - 2 pm"
     },
     "Promotions": {
       "Description": "",
@@ -8713,8 +8745,8 @@
     "Vibe": null,
     "OffersHappyHour": "Yes",
     "HappyHour": {
-      "Days": "Monday, Tuesday, Wednesday, Thursday, Friday",
-      "Start": "4:00:00 PM",
+      "Days": "Wednesday, Thursday, Friday, Saturday, Sunday",
+      "Start": "5:00:00 PM",
       "End": "6:00:00 PM",
       "Start 2": "",
       "End 2": "",
@@ -9082,8 +9114,8 @@
     "OffersHappyHour": "Yes",
     "HappyHour": {
       "Days": "Monday, Tuesday, Wednesday, Thursday, Friday",
-      "Start": "4:00:00 PM",
-      "End": "6:00:00 PM",
+      "Start": "3:00:00 PM",
+      "End": "5:00:00 PM",
       "Start 2": "",
       "End 2": "",
       "Deals": "Drinks",
@@ -9124,13 +9156,13 @@
     "Vibe": null,
     "OffersHappyHour": "Yes",
     "HappyHour": {
-      "Days": "Tuesday",
+      "Days": "Monday, Tuesday, Wednesday, Thursday, Friday",
       "Start": "3:00:00 PM",
-      "End": "9:00:00 PM",
+      "End": "6:15:00 PM",
       "Start 2": "",
       "End 2": "",
       "Deals": "Food, Drinks",
-      "Menu": "Southnorte Mexican Lager: $5\n$2 off all tequila\nVarious taco combinations (3): $15"
+      "Menu": "$2 off all drinks\n$2 off appetizers"
     },
     "Promotions": {
       "Description": "",
@@ -9293,8 +9325,8 @@
     "OffersHappyHour": "Yes",
     "HappyHour": {
       "Days": "Monday, Tuesday, Wednesday, Thursday, Friday",
-      "Start": "4:00:00 PM",
-      "End": "7:00:00 PM",
+      "Start": "3:00:00 PM",
+      "End": "6:00:00 PM",
       "Start 2": "",
       "End 2": "",
       "Deals": "Food, Drinks",
@@ -9546,9 +9578,9 @@
     "HappyHour": {
       "Days": "Monday, Tuesday, Wednesday, Thursday, Friday",
       "Start": "4:00:00 PM",
-      "End": "7:00:00 PM",
+      "End": "6:00:00 PM",
       "Start 2": "10:30:00 PM",
-      "End 2": "12:00:00 AM",
+      "End 2": "12:30:00 AM",
       "Deals": "Drinks",
       "Menu": "2 for 1 on all regular priced drinks\n*Note: late night happy hour from 10:30 - 12:30 Mon - Fri"
     },
@@ -9800,7 +9832,7 @@
     "HappyHour": {
       "Days": "Monday, Tuesday, Wednesday, Thursday, Friday",
       "Start": "2:00:00 PM",
-      "End": "7:00:00 PM",
+      "End": "5:00:00 PM",
       "Start 2": "",
       "End 2": "",
       "Deals": "Drinks",
@@ -10431,7 +10463,7 @@
     "Vibe": null,
     "OffersHappyHour": "Yes",
     "HappyHour": {
-      "Days": "Tuesday, Wednesday, Thursday, Friday, Saturday",
+      "Days": "Tuesday, Wednesday, Thursday",
       "Start": "6:00:00 PM",
       "End": "8:00:00 PM",
       "Start 2": "",
@@ -10732,7 +10764,7 @@
       "Start 2": "",
       "End 2": "",
       "Deals": "Drinks",
-      "Menu": "50% off cocktails\n50% off gin & tonic drafts\n50% off beer & wine"
+      "Menu": "50% off cocktails\n50% off gin & tonic drafts\n50% off beer & wine\nThursday- Sunday happy hour from 10 pm - close"
     },
     "Promotions": {
       "Description": "",
@@ -10856,8 +10888,8 @@
     "OffersHappyHour": "Yes",
     "HappyHour": {
       "Days": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday",
-      "Start": "2:30:00 PM",
-      "End": "5:30:00 PM",
+      "Start": "3:00:00 PM",
+      "End": "6:00:00 PM",
       "Start 2": "",
       "End 2": "",
       "Deals": "Food, Drinks",
@@ -11328,7 +11360,7 @@
     "Vibe": null,
     "OffersHappyHour": "Yes",
     "HappyHour": {
-      "Days": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday",
+      "Days": "Monday, Tuesday, Wednesday, Thursday, Friday",
       "Start": "3:00:00 PM",
       "End": "5:00:00 PM",
       "Start 2": "",
@@ -11630,12 +11662,12 @@
     "OffersHappyHour": "Yes",
     "HappyHour": {
       "Days": "Monday, Tuesday, Wednesday, Thursday, Friday",
-      "Start": "3:00:00 PM",
+      "Start": "11:00:00 AM",
       "End": "5:00:00 PM",
       "Start 2": "",
       "End 2": "",
       "Deals": "Food,Drinks",
-      "Menu": "Rotating Food & Drink Deals"
+      "Menu": "Rotating Food & Drink Deals\nMon / Tues restaurant opens at 2:30 pm"
     },
     "Promotions": {
       "Description": "",
